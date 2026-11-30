@@ -1,0 +1,16 @@
+{
+  "method": "classical fourth-order Runge-Kutta",
+  "m": 1,
+  "g": 1,
+  "a": 1,
+  "initial_x": 2,
+  "initial_p": 0,
+  "energy": 2.0,
+  "dt": 0.01,
+  "steps": 4000,
+  "duration": 40.0,
+  "max_relative_energy_error": 1.3638723483921922e-09,
+  "max_state_difference_after_halving_dt": 1.173199090641144e-08,
+  "hamiltonian_gradient_check": "passed",
+  "exact_energy_contour_check": "passed"
+}
